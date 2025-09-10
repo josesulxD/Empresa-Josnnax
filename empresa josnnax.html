@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang=”es”>
+<head>
+    <meta charset=”UTF-8”>
+    <meta name=”viewport” content=”width=device-width, initial-scale=1.0”>
+    <title>Josnnax – Componentes de Computadoras y Consolas</title>
+    <style>
+•	{
+            Box-sizing: border-box;
+            Margin: 0;
+            Padding: 0;
+            Font-family: ‘Arial’, sans-serif;
+        }
+        
+        Body {
+            Background-color: #f5f5f5;
+            Color: #333;
+            Line-height: 1.6;
+        }
+        
+        Header {
+            Background: linear-gradient(135deg, #0066cc 0%, #003366 100%);
+            Color: white;
+            Padding: 20px 0;
+            Text-align: center;
+            Box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        
+        .logo {
+            Font-size: 36px;
+            Font-weight: bold;
+            Margin-bottom: 10px;
+            Text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        
+        .slogan {
+            Font-style: italic;
+            Margin-bottom: 15px;
+            Color: #ffcc00;
+            Font-size: 18px;
+        }
+        
+        Nav {
+            Background-color: #004080;
+            Padding: 10px 0;
+            Position: sticky;
+            Top: 0;
+            z-index: 100;
+        }
+        
+        Nav ul {
+            Display: flex;
+            Justify-content: center;
+            List-style: none;
+            Flex-wrap: wrap;
+        }
+        
+        Nav ul li {
+            Margin: 5px 15px;
+        }
+        
+        Nav ul li a {
+            Color: white;
+            Text-decoration: none;
+            Font-weight: bold;
+            Padding: 8px 15px;
+            Border-radius: 3px;
+            Transition: background-color 0.3s;
+            Display: inline-block;
+        }
+        
+        Nav ul li a:hover {
+            Background-color: #00264d;
+            Transform: translateY(-2px);
+        }
+        
+        .container {
+            Max-width: 1200px;
+            Margin: 20px auto;
+            Padding: 0 20px;
+        }
+        
+        Section {
+            Background-color: white;
+            Border-radius: 8px;
+            Padding: 25px;
+            Margin-bottom: 25px;
+            Box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            Scroll-margin-top: 80px;
+        }
+        
+        H2 {
+            Color: #0066cc;
+            Border-bottom: 2px solid #0066cc;
+            Padding-bottom: 10px;
+            Margin-bottom: 20px;
+        }
+        
+        .product-category {
+            Display: flex;
+            Flex-wrap: wrap;
+            Gap: 20px;
+            Margin: 20px 0;
+        }
+        
+        .product {
+            Flex: 1 1 300px;
+            Border: 1px solid #ddd;
+            Border-radius: 5px;
+            Padding: 15px;
+            Text-align: center;
+            Transition: transform 0.3s;
+        }
+        
+        .product:hover {
+            Transform: translateY(-5px);
+            Box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        
+        .product img {
+            Max-width: 100%;
+            Height: auto;
+            Border-radius: 5px;
+            Margin-bottom: 10px;
+        }
+        
+        .product h3 {
+            Color: #0066cc;
+            Margin-bottom: 10px;
+        }
+        
+        .contact-info {
+            Display: flex;
+            Flex-wrap: wrap;
+            Gap: 20px;
+        }
+        
+        .contact-info div {
+            Flex: 1 1 300px;
+        }
+        
+        Form {
+            Display: flex;
+            Flex-direction: column;
+            Gap: 15px;
+            Margin-top: 20px;
+        }
+        
+        Form input, form textarea, form select {
+            Padding: 12px;
+            Border: 1px solid #ddd;
+            Border-radius: 5px;
+            Font-size: 16px;
+        }
+        
+        Form button {
+            Background-color: #0066cc;
+            Color: white;
+            Border: none;
+            Padding: 12px 20px;
+            Border-radius: 5px;
+            Cursor: pointer;
+            Font-weight: bold;
+            Transition: background-color 0.3s;
+            Font-size: 16px;
+        }
+        
+        Form button:hover {
+            Background-color: #004d99;
+        }
+        
+        Footer {
+            Background-color: #003366;
+            Color: white;
+            Text-align: center;
+            Padding: 25px 0;
+            Margin-top: 30px;
+        }
+        
+        .social-links {
+            Margin: 15px 0;
+        }
+        
+        .social-links a {
+            Color: white;
+            Margin: 0 10px;
+            Font-size: 20px;
+            Text-decoration: none;
+            Transition: color 0.3s;
+        }
+        
+        .social-links a:hover {
+            Color: #ffcc00;
+        }
+        
+        .review {
+            Border-left: 4px solid #0066cc;
+            Padding: 15px;
+            Margin: 15px 0;
+            Background-color: #f9f9f9;
+        }
+        
+        .review-author {
+            Font-weight: bold;
+            Color: #0066cc;
+        }
+        
+        .review-date {
+            Color: #777;
+            Font-size: 14px;
+        }
+        
+        .mission-vision {
+            Display: flex;
+            Flex-wrap: wrap;
+            Gap: 20px;
+            Margin: 20px 0;
+        }
+        
+        .mission-vision div {
+            Flex: 1 1 400px;
+            Padding: 20px;
+            Border-radius: 8px;
+            Background-color: #f0f8ff;
+        }
+        
+        .mission-vision h3 {
+            Color: #0066cc;
+            Margin-bottom: 15px;
+        }
+        
+        .comment {
+            Background-color: #f9f9f9;
+            Padding: 15px;
+            Margin: 15px 0;
+            Border-radius: 5px;
+            Border-left: 4px solid #0066cc;
+        }
+        
+        .back-to-top {
+            Position: fixed;
+            Bottom: 20px;
+            Right: 20px;
+            Background-color: #0066cc;
+            Color: white;
+            Width: 50px;
+            Height: 50px;
+            Border-radius: 50%;
+            Text-align: center;
+            Line-height: 50px;
+            Text-decoration: none;
+            Font-size: 24px;
+            Box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+            Transition: background-color 0.3s;
+            Display: none;
+        }
+        
+        .back-to-top:hover {
+            Background-color: #004d99;
+        }
+        
+        @media (max-width: 768px) {
+            Nav ul {
+                Flex-direction: column;
+                Align-items: center;
+            }
+            
+            Nav ul li {
+                Margin: 5px 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class=”logo”>JOSNNAX</div>
+        <div class=”slogan”>Potencia tu juego, maximiza tu rendimiento</div>
+    </header>
+    
+    <nav>
+        <ul>
+            <li><a href=”#inicio”>Inicio</a></li>
+            <li><a href=”#productos”>Productos</a></li>
+            <li><a href=”#historia”>Reseñas Históricas</a></li>
+            <li><a href=”#vision”>Visión</a></li>
+            <li><a href=”#mision”>Misión</a></li>
+            <li><a href=”#comentarios”>Banco de Comentarios</a></li>
+            <li><a href=”#contacto”>Contacto</a></li>
+        </ul>
+    </nav>
+    
+    <div class=”container”>
+        <section id=”inicio”>
+            <h2>Bienvenido a Josnnax</h2>
+            <p>En Josnnax encontrarás los mejores componentes de computadoras y consolas de videojuegos al mejor precio del mercado. Somos especialistas en tecnología gaming y ofrecemos productos de alta calidad para que tengas la mejor experiencia de juego.</p>
+            <p>¡Explora nuestro catálogo y lleva tu setup al siguiente nivel!</p>
+        </section>
+        
+        <section id=”productos”>
+            <h2>Nuestros Productos</h2>
+            
+            <h3>Componentes de PC</h3>
+            <div class=”product-category”>
+                <div class=”product”>
+                    <h3>Tarjetas Gráficas</h3>
+                    <p>Las mejores GPU para gaming y edición</p>
+                </div>
+                <div class=”product”>
+                    <h3>Procesadores</h3>
+                    <p>CPU de última generación</p>
+                </div>
+                <div class=”product”>
+                    <h3>Memoria RAM</h3>
+                    <p>Módulos de alta velocidad</p>
+                </div>
+            </div>
+            
+            <h3>Consolas y Accesorios</h3>
+            <div class=”product-category”>
+                <div class=”product”>
+                    <h3>PlayStation</h3>
+                    <p>Consolas, mandos y accesorios</p>
+                </div>
+                <div class=”product”>
+                    <h3>Xbox</h3>
+                    <p>Todo para tu experiencia Xbox</p>
+                </div>
+                <div class=”product”>
+                    <h3>Nintendo</h3>
+                    <p>Productos Switch y más</p>
+                </div>
+            </div>
+        </section>
+        
+        <section id=”historia”>
+            <h2>Reseñas Históricas</h2>
+            <div class=”review”>
+                <p class=”review-author”>Fundación de Josnnax</p>
+                <p class=”review-date”>Enero 2010</p>
+                <p>Josnnax comenzó como un pequeño local en el centro de la ciudad, especializado en componentes de computadoras para gamers. Nuestro fundador, Jonathan Navarro, identificó la necesidad de una tienda especializada en componentes de alta gama para videojuegos.</p>
+            </div>
+            
+            <div class=”review”>
+                <p class=”review-author”>Expansión a consolas</p>
+                <p class=”review-date”>Marzo 2015</p>
+                <p>Después de 5 años de éxito en el mercado de componentes para PC, Josnnax expandió su catálogo para incluir consolas de videojuegos y sus accesorios, respondiendo a la creciente demanda de nuestros clientes.</p>
+            </div>
+            
+            <div class=”review”>
+                <p class=”review-author”>Tienda online</p>
+                <p class=”review-date”>Noviembre 2019</p>
+                <p>Lanzamos nuestra plataforma de comercio electrónico, permitiendo a clientes de todo el país acceder a nuestros productos con envíos a domicilio y soporte técnico remoto.</p>
+            </div>
+        </section>
+        
+        <section id=”mision”>
+            <h2>Misión</h2>
+            <div class=”mission-vision”>
+                <div>
+                    <h3>Nuestra Misión</h3>
+                    <p>Proveer componentes y accesorios de la más alta calidad para gamers y entusiastas de la tecnología, ofreciendo precios competitivos y un servicio excepcional. Nos comprometemos a asesorar a nuestros clientes para que encuentren exactamente lo que necesitan para optimizar su experiencia de juego y trabajo.</p>
+                </div>
+            </div>
+        </section>
+        
+        <section id=”vision”>
+            <h2>Visión</h2>
+            <div class=”mission-vision”>
+                <div>
+                    <h3>Nuestra Visión</h3>
+                    <p>Ser la tienda líder en componentes gaming y tecnología en Latinoamérica, reconocida por nuestra innovación y compromiso con la comunidad gamer. Aspiramos a crear un ecosistema donde los jugadores puedan encontrar todo lo que necesitan, desde hardware hasta comunidades donde compartir su pasión por los videojuegos.</p>
+                </div>
+            </div>
+        </section>
+        
+        <section id=”comentarios”>
+            <h2>Banco de Comentarios</h2>
+            
+            <div class=”comment”>
+                <p class=”review-author”>Carlos Mendoza</p>
+                <p class=”review-date”>15 Agosto 2023</p>
+                <p>Excelente servicio al cliente. Me asesoraron perfectamente para armar mi PC gamer. Los componentes llegaron en perfecto estado y antes de lo esperado. ¡100% recomendados!</p>
+            </div>
+            
+            <div class=”comment”>
+                <p class=”review-author”>María González</p>
+                <p class=”review-date”>2 Septiembre 2023</p>
+                <p>Compré mi PlayStation 5 en Josnnax y quedé encantada con el precio y el servicio de entrega. Además, me regalaron un juego que justo quería comprar. Definitivamente volveré a comprar aquí.</p>
+            </div>
+            
+            <div class=”comment”>
+                <p class=”review-author”>Javier López</p>
+                <p class=”review-date”>28 Octubre 2023</p>
+                <p>Llevo años comprando en Josnnax y nunca me han defraudado. Tienen precios justos y stock constante de los componentes más difíciles de encontrar. Mi setup de sueño fue posible gracias a ellos.</p>
+            </div>
+            
+            <h3>Agrega tu comentario</h3>
+            <form>
+                <input type=”text” placeholder=”Nombre” required>
+                <input type=”email” placeholder=”Email” required>
+                <textarea placeholder=”Tu comentario” rows=”4” required></textarea>
+                <button type=”submit”>Enviar Comentario</button>
+            </form>
+        </section>
+        
+        <section id=”contacto”>
+            <h2>Contacto</h2>
+            <p>¿Tienes preguntas? ¡Contáctanos!</p>
+            
+            <div class=”contact-info”>
+                <div>
+                    <h3>Información de Contacto</h3>
+                    <p><strong>Dirección:</strong> Av. Tecnología 123, Ciudad Gaming</p>
+                    <p><strong>Teléfono:</strong> (123) 456-7890</p>
+                    <p><strong>Email:</strong> <a href=mailto:info@josnnax.com>info@josnnax.com</a></p>
+                    <p><strong>Horario:</strong> Lunes a Sábado: 9:00 – 19:00</p>
+                </div>
+                
+                <div>
+                    <h3>Envíanos un Mensaje</h3>
+                    <form>
+                        <input type=”text” placeholder=”Nombre” required>
+                        <input type=”email” placeholder=”Email” required>
+                        <select>
+                            <option>Consulta sobre productos</option>
+                            <option>Soporte técnico</option>
+                            <option>Garantías</option>
+                            <option>Otro</option>
+                        </select>
+                        <textarea placeholder=”Mensaje” rows=”5” required></textarea>
+                        <button type=”submit”>Enviar Mensaje</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </div>
+    
+    <footer>
+        <p>&copy; 2023 Josnnax – Todos los derechos reservados</p>
+        <div class=”social-links”>
+            <a href=”#”>Facebook</a> | 
+            <a href=”#”>Instagram</a> | 
+            <a href=”#”>Twitter</a> | 
+            <a href=”#”>YouTube</a>
+        </div>
+        <p>Especialistas en componentes de computadoras y consolas de videojuegos</p>
+        <p class=”slogan”>Potencia tu juego, maximiza tu rendimiento</p>
+    </footer>
+    
+    <a href=”#” class=”back-to-top”>?</a>
+
+    <script>
+        // Botón para volver al inicio
+        Const backToTopButton = document.querySelector(‘.back-to-top’);
+        
+        Window.addEventListener(‘scroll’, () => {
+            If (window.pageYOffset > 300) {
+                backToTopButton.style.display = ‘block’;
+            } else {
+                backToTopButton.style.display = ‘none’;
+            }
+        });
+        
+        backToTopButton.addEventListener(‘click’, € => {
+            e.preventDefault();
+            window.scrollTo({ top: 0, behavior: ‘smooth’ });
+        });
+        
+        // Navegación suave al hacer clic en los enlaces
+        Document.querySelectorAll(‘nav a’).forEach(anchor => {
+            Anchor.addEventListener(‘click’, function€ {
+                e.preventDefault();
+                const targetId = this.getAttribute(‘href’);
+                const targetElement = document.querySelector(targetId);
+                
+                window.scrollTo({
+                    top: targetElement.offsetTop – 70,
+                    behavior: ‘smooth’
+                });
+            });
+        });
+    </script>
+</body>
+</html>
+
